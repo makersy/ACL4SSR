@@ -20,7 +20,6 @@ DOMAIN-SUFFIX,ip138.com
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,myteamspeak.com
 DOMAIN-SUFFIX,nodeseek.com
-DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,ping.pe
 DOMAIN-SUFFIX,pmang.cloud
 DOMAIN-SUFFIX,reddit.com
@@ -31,7 +30,6 @@ DOMAIN-SUFFIX,uaa.com
 DOMAIN-SUFFIX,unsplash.com
 DOMAIN-SUFFIX,xn--i2ru8q2qg.com
 DOMAIN-SUFFIX,yunpanjingling.com
-DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,redislabs.com
 DOMAIN-KEYWORD,cylink
@@ -6276,3 +6274,11 @@ DOMAIN-SUFFIX,z-lib.org
 DOMAIN-KEYWORD,1lib
 
 DOMAIN-SUFFIX,linux.do
+
+# Notion
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.new
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notionusercontent.com
