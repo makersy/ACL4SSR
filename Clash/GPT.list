@@ -1,6 +1,7 @@
 # GPT
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,ct.sendgrid.net
 DOMAIN-SUFFIX,coze.com
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,opencode.ai
