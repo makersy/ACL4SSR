@@ -14,3 +14,5 @@ DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-KEYWORD,perplexity
 DOMAIN-KEYWORD,cursor
 DOMAIN-KEYWORD,antigravity
+# Muse (Meta personal AI agent)
+DOMAIN-SUFFIX,muse.ai
