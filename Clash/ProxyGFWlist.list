@@ -6282,3 +6282,10 @@ DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.new
 DOMAIN-SUFFIX,notion-static.com
 DOMAIN-SUFFIX,notionusercontent.com
+
+# Mirasim (now Mira)
+DOMAIN-SUFFIX,mirasim.ai
+DOMAIN-SUFFIX,mira.pro
+DOMAIN-SUFFIX,mirasim.com
+DOMAIN-SUFFIX,mira.builders
+DOMAIN-SUFFIX,mirofish.ai
