@@ -1,6 +1,8 @@
 # 内容：Whatsapp
-# 数量：16条
+# 数量：18条
 DOMAIN-KEYWORD,whatsapp
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp.biz
 IP-CIDR,18.194.0.0/15,no-resolve
 IP-CIDR,34.224.0.0/12,no-resolve
 IP-CIDR,50.22.198.204/30,no-resolve

@@ -65,7 +65,6 @@ DOMAIN-KEYWORD,sci-hub
 DOMAIN-KEYWORD,spotify
 DOMAIN-KEYWORD,telegram
 DOMAIN-KEYWORD,twitter
-DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,youtube
 DOMAIN-KEYWORD,joplin
 DOMAIN-KEYWORD,steam
@@ -5570,8 +5569,6 @@ DOMAIN-SUFFIX,wforum.com
 DOMAIN-SUFFIX,wha.la
 DOMAIN-SUFFIX,whatblocked.com
 DOMAIN-SUFFIX,whatbrowser.org
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsonweibo.com
 DOMAIN-SUFFIX,wheatseeds.org
 DOMAIN-SUFFIX,wheelockslatin.com
@@ -6222,23 +6219,6 @@ IP-CIDR6,2001:b28:f23f::/48,no-resolve
 # TeraBox
 DOMAIN-SUFFIX,terabox.com
 DOMAIN-SUFFIX,teraboxcdn.com
-
-# Whatsapp
-IP-CIDR,18.194.0.0/15,no-resolve
-IP-CIDR,34.224.0.0/12,no-resolve
-IP-CIDR,54.242.0.0/15,no-resolve
-IP-CIDR,50.22.198.204/30,no-resolve
-IP-CIDR,208.43.122.128/27,no-resolve
-IP-CIDR,108.168.174.0/16,no-resolve
-IP-CIDR,173.192.231.32/27,no-resolve
-IP-CIDR,158.85.5.192/27,no-resolve
-IP-CIDR,174.37.243.0/16,no-resolve
-IP-CIDR,158.85.46.128/27,no-resolve
-IP-CIDR,173.192.222.160/27,no-resolve
-IP-CIDR,184.173.128.0/17,no-resolve
-IP-CIDR,158.85.224.160/27,no-resolve
-IP-CIDR,75.126.150.0/16,no-resolve
-IP-CIDR,69.171.235.0/16,no-resolve
 
 # Wikipedia 维基相关域名
 DOMAIN-SUFFIX,mediawiki.org
